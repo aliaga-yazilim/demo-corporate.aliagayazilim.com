@@ -1,0 +1,10 @@
+{
+  "/en/about": {
+    "destination": "/en/about-us",
+    "statusCode": 301
+  },
+  "/kurumsal": {
+    "destination": "/hakkimizda",
+    "statusCode": 301
+  }
+}

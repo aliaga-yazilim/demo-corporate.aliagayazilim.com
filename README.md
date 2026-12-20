@@ -1,2 +1,10 @@
 # demo-corporate.aliagayazilim.com
-demo-corporate.aliagayazilim.com · Aliağa Yazılım
+
+Bu depo, Aliağa Yazılım tarafından hazırlanan statik web sitesini barındırır.
+
+- Adres: https://demo-corporate.aliagayazilim.com/
+- Yayın: GitHub Pages (/)
+
+Dosyalar otomatik yayınla güncellenir; elle yapılan değişiklikler bir sonraki yayında üzerine yazılır.
+
+© Aliağa Yazılım
